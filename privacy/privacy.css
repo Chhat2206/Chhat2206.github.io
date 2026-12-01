@@ -21,18 +21,20 @@
   --rule: #d9d9d3;
   --accent: #c2410c;
   --accent-hover: #9a330a;
+  --nav-rule: #111111;
   --display: "Space Grotesk", system-ui, sans-serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #121211;
-    --fg: #f3f3ef;
-    --body: #d6d6d0;
-    --dim: #a3a39b;
-    --rule: #34342f;
-    --accent: #fb923c;
-    --accent-hover: #fdba74;
+    --bg: #1b1916;
+    --fg: #f2ede5;
+    --body: #cbc4b8;
+    --dim: #9a9387;
+    --rule: #332f29;
+    --accent: #eea877;
+    --accent-hover: #f6c8a6;
+    --nav-rule: #4a453d;
   }
 }
 
@@ -44,7 +46,11 @@ body {
   color: var(--fg);
   font: 16px/1.7 Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
 }
-a { color: var(--accent); text-underline-offset: 3px; }
+a {
+  color: var(--accent); text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+}
+a:hover { text-decoration-color: currentColor; }
 a:hover { color: var(--accent-hover); }
 p, ul { margin: 0; }
 
@@ -53,7 +59,7 @@ p, ul { margin: 0; }
 /* App switcher */
 .apps-nav {
   display: flex; flex-wrap: wrap; gap: 0 28px;
-  padding-bottom: 12px; border-bottom: 1px solid var(--fg);
+  padding-bottom: 12px; border-bottom: 1px solid var(--nav-rule);
   font-size: 15px;
 }
 .apps-nav a {
