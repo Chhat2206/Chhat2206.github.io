@@ -5,177 +5,405 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy: Chhat's apps</title>
 <meta name="description" content="Privacy policy for Better Deal, Stocks, Vacation, Planner and Moonrise Alarm.">
-<link rel="stylesheet" href="../style.css">
+<link rel="preload" href="../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="privacy.css">
 </head>
-<body>
-<main>
-  <h1>Privacy policy</h1>
-  <p class="dim">For Better Deal, Stocks, Vacation, Planner and Moonrise Alarm, Android apps by Chhat.</p>
-  <p class="dim">Last updated 1 December 2026.</p>
+<body class="full" id="top">
+<div class="wrap">
 
-  <ul class="toc">
-    <li><a href="#all">All the apps</a></li>
-    <li><a href="#better-deal">Better Deal</a></li>
-    <li><a href="#stocks">Stocks</a></li>
-    <li><a href="#vacation">Vacation</a></li>
-    <li><a href="#planner">Planner</a></li>
-    <li><a href="#moonrise-alarm">Moonrise Alarm</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
+  <nav class="apps-nav" aria-label="Apps">
+    <a href="#top" data-app="" aria-current="page">All apps</a>
+    <a href="#better-deal" data-app="better-deal">Better Deal</a>
+    <a href="#stocks" data-app="stocks">Stocks</a>
+    <a href="#vacation" data-app="vacation">Vacation</a>
+    <a href="#planner" data-app="planner">Planner</a>
+    <a href="#moonrise-alarm" data-app="moonrise-alarm">Moonrise Alarm</a>
+  </nav>
 
-  <h2 id="all">All the apps</h2>
-  <p>These apps have no accounts and no servers of their own. Nothing you put in them is sent to me. They have no
-    analytics and no tracking of my own. Each shows one small ad, made by Google AdMob (see <a href="#ads">Ads</a>);
-    Plus, a Lunch or Dinner tip, removes it for good.</p>
+  <header class="hero">
+    <h1 id="title">Privacy policy</h1>
+    <div class="hero-meta">
+      <p class="kicker">Privacy policy</p>
+      <p class="updated">Updated 1 December 2026</p>
+    </div>
+    <p class="lede hero-lede">For Better Deal, Stocks, Vacation, Planner and Moonrise Alarm, Android apps by Chhat.</p>
+  </header>
 
-  <h3 id="ads">Ads</h3>
-  <p>Each app shows one small banner, served by Google AdMob. AdMob may collect your device's advertising ID, your
-    approximate location from your internet address, how you interact with the ad, and crash and diagnostic
-    information, to show ads, measure them and prevent fraud, under
-    <a href="https://policies.google.com/technologies/partner-sites">Google's policy for partner apps</a>. What you
-    put in the apps is never given to AdMob. Where the law asks (for example in the EEA and the UK), the app asks for
-    your consent first, and you can change it in the app's Settings, Ad privacy. You can reset or delete your
-    advertising ID in your phone's settings. Plus (the Lunch or Dinner tip, kept by Google Play for your Google
-    account) removes the ad for good, on every phone you use.</p>
+  <main class="content">
 
-  <h3>On your phone</h3>
-  <p>Everything you add stays in the app's storage on your phone. Uninstalling the app deletes it from the phone.
-    If Android's own backup is turned on for your Google account, Android may keep a copy of the app's data in that
-    backup, under Google's policy, so it can come back when you install the app again; I never see it. You can turn
-    that off in your phone's settings, under Backup.</p>
+    <section class="shared" id="all">
+      <h2 class="section-title">All the apps</h2>
+      <p class="section-lede">These apps have no accounts and no servers of their own. Nothing you put in them is sent
+        to me. They have no analytics and no tracking of my own. Each shows one small ad, made by Google AdMob;
+        Plus, a Lunch or Dinner tip, removes it for good.</p>
+      <div class="rows">
+        <div class="row" id="ads" data-apps="stocks vacation planner moonrise-alarm">
+          <h3>Ads</h3>
+          <div class="text">
+            <p>Each app shows one small banner, served by Google AdMob. AdMob may collect your device's advertising
+              ID, your approximate location from your internet address, how you interact with the ad, and crash and
+              diagnostic information, to show ads, measure them and prevent fraud, under
+              <a href="https://policies.google.com/technologies/partner-sites">Google's policy for partner apps</a>.
+              What you put in the apps is never given to AdMob. Where the law asks (for example in the EEA and the
+              UK), the app asks for your consent first, and you can change it in the app's Settings, Ad privacy. You
+              can reset or delete your advertising ID in your phone's settings. Plus (the Lunch or Dinner tip, kept by
+              Google Play for your Google account) removes the ad for good, on every phone you use.</p>
+          </div>
+        </div>
+        <div class="row" id="phone" data-apps="better-deal stocks vacation planner">
+          <h3>On your phone</h3>
+          <div class="text">
+            <p>Everything you add stays in the app's storage on your phone. Uninstalling the app deletes it from the
+              phone. If Android's own backup is turned on for your Google account, Android may keep a copy of the
+              app's data in that backup, under Google's policy, so it can come back when you install the app again; I
+              never see it. You can turn that off in your phone's settings, under Backup.</p>
+          </div>
+        </div>
+        <div class="row" id="drive" data-apps="better-deal stocks vacation planner">
+          <h3>Google Drive save (optional)</h3>
+          <div class="text">
+            <p>If you turn on Google Drive in Settings, you sign in with your Google account and the app saves a copy
+              of its data to a hidden app folder in <em>your own</em> Google Drive, so a new phone can bring it back.
+              The app asks only for that hidden folder (it cannot see your other Drive files) and your email address,
+              which it shows so you know which account is used. I never see the copy or your email.</p>
+            <p><b>To stop:</b> turn Google Drive off in the app's Settings. <b>To delete the copy:</b> in Google
+              Drive on the web, open Settings, then Manage apps, find the app and choose Delete hidden app data.</p>
+          </div>
+        </div>
+        <div class="row" id="tips" data-apps="better-deal stocks vacation planner">
+          <h3>Tips</h3>
+          <div class="text">
+            <p>Tips in Support the developer are paid through Google Play. Google handles the payment under
+              <a href="https://policies.google.com/privacy">Google's privacy policy</a>; I do not get your card or
+              bank details. The app remembers on your phone that you tipped, so it stops asking for a while. In every
+              app the Lunch and Dinner tips are Plus, which removes the ad (and in Better Deal also unlocks Labels);
+              Google Play keeps that purchase with your Google account, so it comes back on a new phone.</p>
+          </div>
+        </div>
+        <div class="row" id="children" data-apps="better-deal stocks vacation planner">
+          <h3>Children</h3>
+          <div class="text">
+            <p>The apps are not made for children under 13 and do not knowingly collect anything from them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h3>Google Drive save (optional)</h3>
-  <p>If you turn on Google Drive in Settings, you sign in with your Google account and the app saves a copy of
-    its data to a hidden app folder in <em>your own</em> Google Drive, so a new phone can bring it back. The app
-    asks only for that hidden folder (it cannot see your other Drive files) and your email address, which it shows
-    so you know which account is used. I never see the copy or your email.</p>
-  <p>To stop: turn Google Drive off in the app's Settings. To delete the copy: in Google Drive on the web, open
-    Settings, then Manage apps, find the app and choose Delete hidden app data.</p>
+    <section class="app" id="better-deal">
+      <h2 class="section-title">Better Deal</h2>
+      <p class="section-lede app-lede">Better Deal has no account and no server of its own, and no analytics or
+        tracking of my own. Nothing you put in it is sent to me.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>Camera</h3>
+          <div class="text">
+            <p>Used only when you snap a price tag or an ingredient label. Price tags are read on your phone by
+              Google's ML Kit text recognition; labels are read on your phone by PaddleOCR's text models, which are
+              inside the app. Your photos are not uploaded anywhere, except into your own Google Drive if you turn the
+              save on. ML Kit may send Google anonymous figures about how well it runs, never your photos.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Your tags, labels and photos</h3>
+          <div class="text">
+            <p>They stay on your phone, and in your Google Drive if you turn that on. What the app says about a label
+              (what to watch, calories, allergy information) is worked out on your phone.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Ads</h3>
+          <div class="text">
+            <p>A small banner under the price page is served by Google AdMob. AdMob may collect your device's
+              advertising ID, your approximate location from your internet address, and how you interact with the ad,
+              to show ads, measure them and prevent fraud, under
+              <a href="https://policies.google.com/technologies/partner-sites">Google's policy for partner apps</a>.
+              What you put in the app is never given to AdMob. Where the law asks (for example in the EEA and the UK),
+              the app asks for your consent first, and you can change it in Settings, Ad privacy. You can reset or
+              delete your advertising ID in your phone's settings. Plus (a tip of 99 baht or more) removes the
+              ad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h3>Tips</h3>
-  <p>Tips in Support the developer are paid through Google Play. Google handles the payment under
-    <a href="https://policies.google.com/privacy">Google's privacy policy</a>; I do not get your card or bank
-    details. The app remembers on your phone that you tipped, so it stops asking for a while. In every app the Lunch
-    and Dinner tips are Plus, which removes the ad (and in Better Deal also unlocks Labels); Google Play keeps that
-    purchase with your Google account, so it comes back on a new phone.</p>
+    <section class="app" id="stocks">
+      <h2 class="section-title">Stocks</h2>
+      <p class="section-lede app-lede">Stocks has no account and no server of its own, and no analytics or tracking
+        of my own. Nothing you put in it is sent to me.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>What you type</h3>
+          <div class="text">
+            <p>What you own, buys, sells and dividends stay on your phone, and in your Google Drive if you turn that
+              on.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Prices</h3>
+          <div class="text">
+            <p>Stock and fund prices are the ones you type; the app reads no stock market. If you leave Settings,
+              Prices from the internet on, it asks two public services: Bitkub, for the price in baht of a coin held
+              in a baht account (the coin's symbol is sent), and Frankfurter, for the European Central Bank's
+              exchange rates (two currency codes are sent). Like any web request, they see what is asked and your
+              internet address. How much you own is never sent. Turn the switch off and nothing is asked.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Notifications</h3>
+          <div class="text">
+            <p>Reminders about your pending orders, made on the phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h3>Children</h3>
-  <p>The apps are not made for children under 13 and do not knowingly collect anything from them.</p>
+    <section class="app" id="vacation">
+      <h2 class="section-title">Vacation</h2>
+      <p class="section-lede app-lede">Vacation has no account and no server of its own, and no analytics or
+        tracking of my own. Nothing you put in it is sent to me.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>Your trips</h3>
+          <div class="text">
+            <p>Bags, items, places, notes, photos and voice notes stay on your phone, and in your Google Drive if you
+              turn that on.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Location</h3>
+          <div class="text">
+            <p>Used to save where a trip, stay, place or spot is, to name where you leave from, to sort places by how
+              near they are, and to show where you are on the trip map. The point is sent to OpenStreetMap's
+              Nominatim to name the place, and to the OpenStreetMap Overpass server at overpass-api.de to find what
+              is nearby. The app never tracks you in the background.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Maps</h3>
+          <div class="text">
+            <p>Map pictures come from OpenStreetMap, which sees the area you look at and your internet address.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Pictures for your spots</h3>
+          <div class="text">
+            <p>When a thing to do has no photo of yours, the app asks Openverse for a picture by the spot's name (and
+              the trip's place), and Wikimedia Commons for one taken near the spot. They see that name or where the
+              spot is, and your internet address. A picture it finds is loaded from where it is kept (for example
+              Wikimedia or Flickr), which sees your internet address. The pictures it shows are credited in
+              Settings, Credits.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Calendar</h3>
+          <div class="text">
+            <p>Read on your phone to find your flights. Nothing from it is sent anywhere.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Camera and microphone</h3>
+          <div class="text">
+            <p>Only for the photos and voice notes you choose to add.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Links</h3>
+          <div class="text">
+            <p>Links to Google Maps or Google search open in your browser or the Maps app, under Google's own policy.
+              If you attach a Google Maps link to a place, the app follows that link (to Google) to see where it
+              points, and asks OpenStreetMap's Nominatim for the place by its name.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Notifications</h3>
+          <div class="text">
+            <p>Reminders such as check-out, made on the phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h2 id="better-deal">Better Deal</h2>
-  <ul>
-    <li><b>Camera:</b> used only when you snap a price tag or an ingredient label. Price tags are read on your
-      phone by Google's ML Kit text recognition; labels are read on your phone by PaddleOCR's text models, which
-      are inside the app. Your photos are not uploaded anywhere, except into your own Google Drive if you turn the
-      save on. ML Kit may send Google anonymous figures about how
-      well it runs, never your photos.</li>
-    <li><b>Your tags, labels and photos</b> stay on your phone, and in your Google Drive if you turn that on. What
-      the app says about a label (what to watch, calories, allergy information) is worked out on your phone.</li>
-    <li><b>Ads:</b> a small banner under the price page is served by Google AdMob. AdMob may collect your device's
-      advertising ID, your approximate location from your internet address, and how you interact with the ad, to
-      show ads, measure them and prevent fraud, under
-      <a href="https://policies.google.com/technologies/partner-sites">Google's policy for partner apps</a>.
-      Where the law asks (for example in the EEA and the UK), the app asks for your consent first, and you can change
-      it in Settings, Ad privacy. You can reset or delete your advertising ID in your phone's settings. Plus (a tip of
-      99 baht or more) removes the ad.</li>
-  </ul>
+    <section class="app" id="planner">
+      <h2 class="section-title">Planner</h2>
+      <p class="section-lede app-lede">Planner has no account and no server of its own, and no analytics or
+        tracking of my own. Nothing you put in it is sent to me.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>Your events and to-dos</h3>
+          <div class="text">
+            <p>They stay on your phone, and in your Google Drive if you turn that on.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Calendar</h3>
+          <div class="text">
+            <p>Read on your phone to show your calendars' events in the app and the widget. Nothing from it is sent
+              anywhere.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Alarms and notifications</h3>
+          <div class="text">
+            <p>The reminders you set, made on the phone.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Ads</h3>
+          <div class="text">
+            <p>One small banner under the page in the app, never on the widget.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h2 id="stocks">Stocks</h2>
-  <ul>
-    <li><b>What you type</b> (what you own, buys, sells and dividends) stays on your phone, and in your Google
-      Drive if you turn that on.</li>
-    <li><b>Prices:</b> stock and fund prices are the ones you type; the app reads no stock market. If you leave
-      Settings, Prices from the internet on, it asks two public services: Bitkub, for the price in baht of a coin
-      held in a baht account (the coin's symbol is sent), and Frankfurter, for the European Central Bank's exchange
-      rates (two currency codes are sent). Like any web request, they see what is asked and your internet address.
-      How much you own is never sent. Turn the switch off and nothing is asked.</li>
-    <li><b>Notifications:</b> reminders about your pending orders, made on the phone.</li>
-    <li><b>Ads:</b> one small banner under the page, from Google AdMob; see <a href="#ads">Ads</a>. Plus removes it.</li>
-  </ul>
+    <section class="app" id="moonrise-alarm">
+      <h2 class="section-title"><span id="orbit-alarm"></span>Moonrise Alarm</h2>
+      <p class="section-lede">Moonrise Alarm, an alarm clock, has no account, no analytics and no server of its own.
+        Nothing you put in it is sent to me. It shows one small ad on its Alarms, Timer and Stopwatch tabs (never on
+        the bedside standby or a ringing alarm), from Google AdMob: see <a href="#ads">Ads</a>. It has no Google
+        Drive save.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>Your alarms and timers</h3>
+          <div class="text">
+            <p>Times, days, names, sounds and settings, and a Tidal link if you paste one, stay on your phone or
+              tablet. If Android's own backup is turned on for your Google account, Android may include them in that
+              backup, under Google's policy; the app itself sends them nowhere. The backup never holds the device's
+              link id or the keys of your linked devices. The stopwatch stays on the device it runs on. Uninstalling
+              the app deletes them.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Linking your devices (optional)</h3>
+          <div class="text">
+            <p>If you link your phone and your tablet, they talk directly to each other over your own Wi-Fi, to keep
+              your alarms the same on both and to stop or snooze both at once. They talk only to devices you linked
+              yourself, by checking that both show the same 6-digit number, and only on Wi-Fi, on the same local
+              network. Nothing goes over the internet or to any server, and I never see it.</p>
+            <p>What they send each other is encrypted, so nobody else on the Wi-Fi can read it; what others on the
+              same Wi-Fi can see is that the app is there, under a random id, and the two devices' names while you
+              are linking them. The link is open only in the hour before an alarm (or before the old time of an alarm
+              you changed while the other device was away) and while the app is on screen. Removing a linked device
+              in Settings ends it.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Tidal (optional)</h3>
+          <div class="text">
+            <p>If you choose Tidal for an alarm, the app opens your link in the Tidal app when the alarm rings. What
+              Tidal does is under Tidal's own policy.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Tips</h3>
+          <div class="text">
+            <p>Paid through Google Play under <a href="https://policies.google.com/privacy">Google's privacy
+              policy</a>; I do not get your card or bank details. The Lunch and Dinner tips are Plus, which removes
+              the ad. The app remembers on your device that you tipped, so it stops asking for a while.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Permissions, and why</h3>
+          <div class="text">
+            <ul>
+              <li>Alarms and reminders (exact alarms): to ring at the minute you set.</li>
+              <li>Full-screen notifications: to show a ringing alarm over the lock screen, with Stop and Snooze.</li>
+              <li>Notifications: to show a ringing alarm or timer, and while two linked devices are keeping in
+                touch.</li>
+              <li>Running in the foreground: to keep ringing until you press Stop or Snooze, and to keep the link to
+                your other device open in the hour before an alarm.</li>
+              <li>Run at start-up: to set your alarms again after the device restarts.</li>
+              <li>Vibration and keeping the device awake: to buzz and to keep ringing while the screen is off.</li>
+              <li>Network and Wi-Fi access: to find your linked devices on the same Wi-Fi and talk to them, and for
+                the ad and Google Play (tips and Plus).</li>
+              <li>Google Play billing: for tips and Plus.</li>
+              <li>Advertising ID: for the ad (Google AdMob).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Children</h3>
+          <div class="text">
+            <p>The app is not made for children under 13 and does not knowingly collect anything from them.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <h2 id="vacation">Vacation</h2>
-  <ul>
-    <li><b>Your trips</b> (bags, items, places, notes, photos and voice notes) stay on your phone, and in your
-      Google Drive if you turn that on.</li>
-    <li><b>Location:</b> used to save where a trip, stay, place or spot is, to name where you leave from, to sort
-      places by how near they are, and to show where you are on the trip map. The point is sent to OpenStreetMap's
-      Nominatim to name the place, and to the OpenStreetMap Overpass server at overpass-api.de to find what is
-      nearby. The app never tracks you in the background.</li>
-    <li><b>Maps:</b> map pictures come from OpenStreetMap, which sees the area you look at and your internet
-      address.</li>
-    <li><b>Pictures for your spots:</b> when a thing to do has no photo of yours, the app asks Openverse for a
-      picture by the spot's name (and the trip's place), and Wikimedia Commons for one taken near the spot. They see
-      that name or where the spot is, and your internet address. A picture it finds is loaded from where it is kept
-      (for example Wikimedia or Flickr), which sees your internet address. The pictures it shows are credited in
-      Settings, Credits.</li>
-    <li><b>Calendar:</b> read on your phone to find your flights. Nothing from it is sent anywhere.</li>
-    <li><b>Camera and microphone:</b> only for the photos and voice notes you choose to add.</li>
-    <li><b>Links</b> to Google Maps or Google search open in your browser or the Maps app, under Google's own
-      policy. If you attach a Google Maps link to a place, the app follows that link (to Google) to see where it
-      points, and asks OpenStreetMap's Nominatim for the place by its name.</li>
-    <li><b>Notifications:</b> reminders such as check-out, made on the phone.</li>
-    <li><b>Ads:</b> one small banner under the page, from Google AdMob; see <a href="#ads">Ads</a>. Plus removes it.</li>
-  </ul>
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <h2>Contact</h2>
+        <div class="text">
+          <a class="email" href="mailto:chhat.apps@gmail.com">chhat.apps@gmail.com</a>
+          <p>Questions about this policy or your data, or a bug or something not right in an app. Each app also has
+            Report a problem in its Settings, which starts that email for you.</p>
+          <p>If you email me, I get your email address and what you write. Report a problem adds the app's name and
+            version and your phone's model and Android version to the draft, so I can find the problem; you see them
+            before you send and can take them out. I use all of it only to answer you and fix the app.</p>
+          <p class="note">If this policy changes, the new version is posted here with a new date.</p>
+        </div>
+      </div>
+    </section>
 
-  <h2 id="planner">Planner</h2>
-  <ul>
-    <li><b>Your events and to-dos</b> stay on your phone, and in your Google Drive if you turn that on.</li>
-    <li><b>Calendar:</b> read on your phone to show your calendars' events in the app and the widget. Nothing
-      from it is sent anywhere.</li>
-    <li><b>Alarms and notifications:</b> the reminders you set, made on the phone.</li>
-    <li><b>Ads:</b> one small banner under the page in the app (never on the widget), from Google AdMob; see <a href="#ads">Ads</a>. Plus removes it.</li>
-  </ul>
+  </main>
+</div>
 
-  <h2 id="moonrise-alarm"><span id="orbit-alarm"></span>Moonrise Alarm</h2>
-  <p>Moonrise Alarm, an alarm clock, has no account, no analytics and no server of its own. Nothing you put in it
-    is sent to me. It shows one small ad on its Alarms, Timer and Stopwatch tabs (never on the bedside standby or a
-    ringing alarm), from Google AdMob: see <a href="#ads">Ads</a>. It has no Google Drive save.</p>
-  <ul>
-    <li><b>Your alarms and timers</b> (times, days, names, sounds and settings, and a Tidal link if you paste one)
-      stay on your phone or tablet. If Android's own backup is turned on for your Google account, Android may include
-      them in that backup, under Google's policy; the app itself sends them nowhere. The backup never holds the
-      device's link id or the keys of your linked devices. The stopwatch stays on the device
-      it runs on. Uninstalling the app deletes them.</li>
-    <li><b>Linking your devices (optional):</b> if you link your phone and your tablet, they talk directly to each
-      other over your own Wi-Fi, to keep your alarms the same on both and to stop or snooze both at once. They talk
-      only to devices you linked yourself, by checking that both show the same 6-digit number, and only on Wi-Fi, on
-      the same local network. Nothing goes over the internet or to any server, and I never see it. What they send
-      each other is encrypted, so nobody else on the Wi-Fi can read it; what others on the same Wi-Fi can see is that
-      the app is there, under a random id, and the two devices' names while you are linking them. The link is open
-      only in the hour before an alarm (or before the old time of an alarm you changed while the other device was
-      away) and while the app is on screen. Removing a linked device in Settings ends it.</li>
-    <li><b>Tidal (optional):</b> if you choose Tidal for an alarm, the app opens your link in the Tidal app when the
-      alarm rings. What Tidal does is under Tidal's own policy.</li>
-    <li><b>Tips:</b> paid through Google Play under
-      <a href="https://policies.google.com/privacy">Google's privacy policy</a>; I do not get your card or bank
-      details. The Lunch and Dinner tips are Plus, which removes the ad. The app remembers on your device that you tipped, so it stops asking for a
-      while.</li>
-    <li><b>Permissions,</b> and why:
-      <ul>
-        <li>Alarms and reminders (exact alarms): to ring at the minute you set.</li>
-        <li>Full-screen notifications: to show a ringing alarm over the lock screen, with Stop and Snooze.</li>
-        <li>Notifications: to show a ringing alarm or timer, and while two linked devices are keeping in touch.</li>
-        <li>Running in the foreground: to keep ringing until you press Stop or Snooze, and to keep the link to your
-          other device open in the hour before an alarm.</li>
-        <li>Run at start-up: to set your alarms again after the device restarts.</li>
-        <li>Vibration and keeping the device awake: to buzz and to keep ringing while the screen is off.</li>
-        <li>Network and Wi-Fi access: to find your linked devices on the same Wi-Fi and talk to them, and for the
-          ad and Google Play (tips and Plus).</li>
-        <li>Google Play billing: for tips and Plus.</li>
-        <li>Advertising ID: for the ad (Google AdMob).</li>
-      </ul></li>
-    <li><b>Children:</b> the app is not made for children under 13 and does not knowingly collect anything from
-      them.</li>
-  </ul>
+<script>
+(function () {
+  var APPS = {
+    "better-deal": "Better Deal",
+    "stocks": "Stocks",
+    "vacation": "Vacation",
+    "planner": "Planner",
+    "moonrise-alarm": "Moonrise Alarm"
+  };
+  var ALIASES = { "orbit-alarm": "moonrise-alarm" };
+  var current = null;
 
-  <h2 id="contact">Contact</h2>
-  <p>Questions about this policy or your data, or a bug or something not right in an app:
-    <a href="mailto:chhat.apps@gmail.com">chhat.apps@gmail.com</a>. Each app also has Report a problem in its
-    Settings, which starts that email for you.</p>
-  <p>If you email me, I get your email address and what you write. Report a problem adds the app's name and version
-    and your phone's model and Android version to the draft, so I can find the problem; you see them before you
-    send and can take them out. I use all of it only to answer you and fix the app.</p>
-  <p>If this policy changes, the new version is posted here with a new date.</p>
-</main>
+  function show(app) {
+    current = app;
+    document.body.className = app ? "one-app" : "full";
+    document.getElementById("title").textContent = app ? APPS[app] : "Privacy policy";
+    document.title = app ? "Privacy policy: " + APPS[app] : "Privacy policy: Chhat's apps";
+
+    document.querySelectorAll("section.app").forEach(function (s) {
+      s.hidden = !!app && s.id !== app;
+    });
+    document.querySelectorAll(".shared [data-apps]").forEach(function (row) {
+      row.hidden = !!app && row.getAttribute("data-apps").split(" ").indexOf(app) < 0;
+    });
+    document.querySelectorAll(".apps-nav a").forEach(function (a) {
+      if (a.getAttribute("data-app") === (app || "")) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+  }
+
+  function route(atLoad) {
+    var hash = decodeURIComponent(location.hash.slice(1));
+    var app = ALIASES[hash] || hash;
+
+    if (APPS[app]) {
+      show(app);
+      window.scrollTo(0, 0);
+      return;
+    }
+    if (hash === "" || hash === "top") {
+      show(null);
+      if (!atLoad) window.scrollTo(0, 0);
+      return;
+    }
+    // Any other anchor (#ads, #contact, ...): stay on this app's page if the anchor is part of it,
+    // otherwise open the whole policy so the anchor exists.
+    var target = document.getElementById(hash);
+    if (!current || !target || target.closest("[hidden]")) show(null);
+    if (target) target.scrollIntoView();
+  }
+
+  route(true);
+  window.addEventListener("hashchange", function () { route(false); });
+  // The browser may jump to the app's section after this script runs; an app's page starts at the top.
+  window.addEventListener("load", function () { if (current) window.scrollTo(0, 0); });
+})();
+</script>
 </body>
 </html>
