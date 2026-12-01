@@ -6,12 +6,13 @@
 <title>Privacy policy: Chhat's apps</title>
 <meta name="description" content="Privacy policy for Better Deal, Stocks, Vacation, Planner and Moonrise Alarm.">
 <link rel="preload" href="../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="privacy.css">
 </head>
 <body class="full" id="top">
 <div class="wrap">
 
-  <nav class="apps-nav" aria-label="Apps">
+  <nav class="topnav" aria-label="Apps">
     <a href="#top" data-app="" aria-current="page">All apps</a>
     <a href="#better-deal" data-app="better-deal">Better Deal</a>
     <a href="#stocks" data-app="stocks">Stocks</a>
@@ -372,7 +373,7 @@
     document.querySelectorAll(".shared [data-apps]").forEach(function (row) {
       row.hidden = !!app && row.getAttribute("data-apps").split(" ").indexOf(app) < 0;
     });
-    document.querySelectorAll(".apps-nav a").forEach(function (a) {
+    document.querySelectorAll(".topnav a").forEach(function (a) {
       if (a.getAttribute("data-app") === (app || "")) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
