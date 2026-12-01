@@ -66,7 +66,8 @@
   <ul>
     <li><b>Camera:</b> used only when you snap a price tag or an ingredient label. Price tags are read on your
       phone by Google's ML Kit text recognition; labels are read on your phone by PaddleOCR's text models, which
-      are inside the app. Your photos are not uploaded anywhere. ML Kit may send Google anonymous figures about how
+      are inside the app. Your photos are not uploaded anywhere, except into your own Google Drive if you turn the
+      save on. ML Kit may send Google anonymous figures about how
       well it runs, never your photos.</li>
     <li><b>Your tags, labels and photos</b> stay on your phone, and in your Google Drive if you turn that on. What
       the app says about a label (what to watch, calories, allergy information) is worked out on your phone.</li>
@@ -132,14 +133,17 @@
   <ul>
     <li><b>Your alarms and timers</b> (times, days, names, sounds and settings, and a Tidal link if you paste one)
       stay on your phone or tablet. If Android's own backup is turned on for your Google account, Android may include
-      them in that backup, under Google's policy; the app itself sends them nowhere. The stopwatch stays on the device
+      them in that backup, under Google's policy; the app itself sends them nowhere. The backup never holds the
+      device's link id or the keys of your linked devices. The stopwatch stays on the device
       it runs on. Uninstalling the app deletes them.</li>
     <li><b>Linking your devices (optional):</b> if you link your phone and your tablet, they talk directly to each
       other over your own Wi-Fi, to keep your alarms the same on both and to stop or snooze both at once. They talk
-      only to devices you linked yourself, by checking that both show the same 6-digit number, and only on the same
-      local network. Nothing goes over the internet or to any server, and I never see it. What they send each other is encrypted, so
-      nobody else on the Wi-Fi can read it. The link is open only in
-      the hour before an alarm and while the app is on screen. Removing a linked device in Settings ends it.</li>
+      only to devices you linked yourself, by checking that both show the same 6-digit number, and only on Wi-Fi, on
+      the same local network. Nothing goes over the internet or to any server, and I never see it. What they send
+      each other is encrypted, so nobody else on the Wi-Fi can read it; what others on the same Wi-Fi can see is that
+      the app is there, under a random id, and the two devices' names while you are linking them. The link is open
+      only in the hour before an alarm (or before the old time of an alarm you changed while the other device was
+      away) and while the app is on screen. Removing a linked device in Settings ends it.</li>
     <li><b>Tidal (optional):</b> if you choose Tidal for an alarm, the app opens your link in the Tidal app when the
       alarm rings. What Tidal does is under Tidal's own policy.</li>
     <li><b>Tips:</b> paid through Google Play under
