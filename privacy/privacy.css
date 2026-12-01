@@ -19,7 +19,7 @@
 .one-app .shared > .section-lede { display: none; }
 .one-app .app .section-lede { margin-top: 0; font-size: 20px; line-height: 1.55; }
 .one-app .app .rows { border-bottom: 0; }
-/* The browser jumps to #better-deal etc. on load; on that app's own page this lands at the top instead */
+/* The browser jumps to #labelcam etc. on load; on that app's own page this lands at the top instead */
 .one-app section.app { scroll-margin-top: 100vh; }
 .one-app .shared .rows { margin-top: 0; }
 .one-app .hero-lede { display: none; }
