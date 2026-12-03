@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy: Chhat's apps</title>
-<meta name="description" content="Privacy policy for LabelCam, Stocks, Vacation, Planner and Moonrise Alarm.">
+<meta name="description" content="Privacy policy for LabelCam, Stocks, Vacation, Planner and Moonlink Alarm.">
 <link rel="preload" href="../fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css?v=4">
 <link rel="stylesheet" href="privacy.css?v=4">
@@ -18,7 +18,7 @@
     <a href="#stocks" data-app="stocks">Stocks</a>
     <a href="#vacation" data-app="vacation">Vacation</a>
     <a href="#planner" data-app="planner">Planner</a>
-    <a href="#moonrise-alarm" data-app="moonrise-alarm">Moonrise Alarm</a>
+    <a href="#moonlink-alarm" data-app="moonlink-alarm">Moonlink Alarm</a>
   </nav>
 
   <header class="hero">
@@ -27,7 +27,7 @@
       <p class="kicker">Privacy policy</p>
       <p class="updated">Updated 3 December 2026</p>
     </div>
-    <p class="lede hero-lede">For LabelCam, Stocks, Vacation, Planner and Moonrise Alarm, Android apps by Chhat.</p>
+    <p class="lede hero-lede">For LabelCam, Stocks, Vacation, Planner and Moonlink Alarm, Android apps by Chhat.</p>
   </header>
 
   <main class="content">
@@ -38,7 +38,7 @@
         to me. They have no analytics and no tracking of my own. Each shows one small ad, made by Google AdMob;
         Plus, a Lunch or Dinner tip, removes it for good.</p>
       <div class="rows">
-        <div class="row" id="ads" data-apps="stocks vacation planner moonrise-alarm">
+        <div class="row" id="ads" data-apps="stocks vacation planner moonlink-alarm">
           <h3>Ads</h3>
           <div class="text">
             <p>Each app shows one small banner, served by Google AdMob. AdMob may collect your device's advertising
@@ -257,9 +257,9 @@
       </div>
     </section>
 
-    <section class="app" id="moonrise-alarm">
-      <h2 class="section-title"><span id="orbit-alarm"></span>Moonrise Alarm</h2>
-      <p class="section-lede">Moonrise Alarm, an alarm clock, has no account, no analytics and no server of its own.
+    <section class="app" id="moonlink-alarm">
+      <h2 class="section-title"><span id="orbit-alarm"></span><span id="moonrise-alarm"></span>Moonlink Alarm</h2>
+      <p class="section-lede">Moonlink Alarm, an alarm clock that links your own devices, has no account, no analytics and no server of its own.
         Nothing you put in it is sent to me. It shows one small ad on its Alarms, Timer and Stopwatch tabs (never on
         the bedside standby or a ringing alarm), from Google AdMob: see <a href="#ads">Ads</a>. It has no Google
         Drive save.</p>
@@ -309,6 +309,8 @@
             <ul>
               <li>Alarms and reminders (exact alarms): to ring at the minute you set.</li>
               <li>Full-screen notifications: to show a ringing alarm over the lock screen, with Stop and Snooze.</li>
+              <li>Display over other apps: to open a ringing alarm or timer over the app you are using, with Stop and
+                Snooze, instead of only a notification.</li>
               <li>Notifications: to show a ringing alarm or timer, and while two linked devices are keeping in
                 touch.</li>
               <li>Running in the foreground: to keep ringing until you press Stop or Snooze, and to keep the link to
@@ -359,9 +361,9 @@
     "stocks": "Stocks",
     "vacation": "Vacation",
     "planner": "Planner",
-    "moonrise-alarm": "Moonrise Alarm"
+    "moonlink-alarm": "Moonlink Alarm"
   };
-  var ALIASES = { "orbit-alarm": "moonrise-alarm", "better-deal": "labelcam" };
+  var ALIASES = { "orbit-alarm": "moonlink-alarm", "moonrise-alarm": "moonlink-alarm", "better-deal": "labelcam" };
   var current = null;
 
   function show(app) {
