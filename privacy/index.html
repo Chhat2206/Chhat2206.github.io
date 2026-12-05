@@ -19,15 +19,16 @@
     <a href="#vacation" data-app="vacation">Vacation</a>
     <a href="#planner" data-app="planner">Planner</a>
     <a href="#moonlink-alarm" data-app="moonlink-alarm">Moonlink Alarm</a>
+    <a href="#translate" data-app="translate">SayThai</a>
   </nav>
 
   <header class="hero">
     <h1 id="title">Privacy policy</h1>
     <div class="hero-meta">
       <p class="kicker">Privacy policy</p>
-      <p class="updated">Updated 4 December 2026</p>
+      <p class="updated">Updated 5 December 2026</p>
     </div>
-    <p class="lede hero-lede">For LabelCam, Stocks, Vacation, Planner and Moonlink Alarm, Android apps by Chhat.</p>
+    <p class="lede hero-lede">For LabelCam, Stocks, Vacation, Planner, Moonlink Alarm and SayThai, Android apps by Chhat.</p>
   </header>
 
   <main class="content">
@@ -38,7 +39,7 @@
         to me. They have no analytics and no tracking of my own. Each shows one small ad, made by Google AdMob,
         which a purchase in the app removes (see each app).</p>
       <div class="rows">
-        <div class="row" id="ads" data-apps="stocks vacation planner moonlink-alarm">
+        <div class="row" id="ads" data-apps="stocks vacation planner moonlink-alarm translate">
           <h3>Ads</h3>
           <div class="text">
             <p>Each app shows one small banner, served by Google AdMob. AdMob may collect your device's advertising
@@ -83,7 +84,7 @@
               tips.</p>
           </div>
         </div>
-        <div class="row" id="children" data-apps="labelcam stocks vacation planner">
+        <div class="row" id="children" data-apps="labelcam stocks vacation planner translate">
           <h3>Children</h3>
           <div class="text">
             <p>The apps are not made for children under 13 and do not knowingly collect anything from them.</p>
@@ -341,6 +342,65 @@
       </div>
     </section>
 
+    <section class="app" id="translate">
+      <h2 class="section-title"><span id="saythai"></span>SayThai</h2>
+      <p class="section-lede">SayThai, an English and Thai translator with readings you can say, has no account, no
+        analytics and no server of its own. Nothing you type in it is sent to me. It shows one small ad under its
+        Translate page (never on the widget), from Google AdMob: see <a href="#ads">Ads</a>. It has no Google Drive
+        save.</p>
+      <div class="rows">
+        <div class="row">
+          <h3>What you type and translate</h3>
+          <div class="text">
+            <p>Translation happens on your phone, by Google ML Kit's on-device translator (powered by Google
+              Translate). The first time, the app downloads Google's English and Thai language models (about 30 MB
+              each) from Google; after that nothing you type leaves your phone to be translated. ML Kit may send
+              Google anonymous figures about how well it runs, never what you type. The lines you translated are kept
+              on your phone as your history, and shown on the widget if you add it; delete any of them in the app.
+              Uninstalling the app deletes them. If Android's own backup is turned on for your Google account, Android
+              may include them in that backup, under Google's policy; the app itself sends them nowhere.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>The voice</h3>
+          <div class="text">
+            <p>Thai is said aloud by your phone's own text-to-speech voice (Android's speech engine, usually Google's),
+              under that engine's own policy. The app sends nothing to the internet to speak.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Readings and word meanings</h3>
+          <div class="text">
+            <p>They come from a word list inside the app, adapted from <a href="https://en.wiktionary.org/">Wiktionary</a>
+              and shared under the same licence, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA
+              4.0</a>: <a href="/saythai/wiktionary-thai-readings.tsv">download the word list</a>. Looking a word up
+              sends nothing anywhere.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Tips</h3>
+          <div class="text">
+            <p>Paid through Google Play under <a href="https://policies.google.com/privacy">Google's privacy
+              policy</a>; I do not get your card or bank details. Coffee is a subscription (50 baht a month, or
+              Google Play's price where you live) that removes the ad while it is paid for; cancel it any time in
+              Google Play. Dinner (700 baht once) and a Custom tip of $30 or more remove it for good, kept by Google
+              Play with your Google account.</p>
+          </div>
+        </div>
+        <div class="row">
+          <h3>Permissions, and why</h3>
+          <div class="text">
+            <ul>
+              <li>Internet and network access: to download the language models once, and for the ad and Google Play
+                (tips).</li>
+              <li>Google Play billing: for tips and removing the ad.</li>
+              <li>Advertising ID: for the ad (Google AdMob).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <footer class="contact" id="contact">
       <div class="contact-card">
         <div>
@@ -371,9 +431,10 @@
     "stocks": "Stocks",
     "vacation": "Vacation",
     "planner": "Planner",
-    "moonlink-alarm": "Moonlink Alarm"
+    "moonlink-alarm": "Moonlink Alarm",
+    "translate": "SayThai"
   };
-  var ALIASES = { "orbit-alarm": "moonlink-alarm", "moonrise-alarm": "moonlink-alarm", "better-deal": "labelcam" };
+  var ALIASES = { "orbit-alarm": "moonlink-alarm", "moonrise-alarm": "moonlink-alarm", "better-deal": "labelcam", "saythai": "translate" };
   var current = null;
 
   function show(app) {
